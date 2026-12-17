@@ -32,7 +32,7 @@ header:
   <span style="font-size:13px;"> Under Review </span>
 
 - Does Crime-Related Google Search Predict Urban Crime? Evidence & Measurement Lessons from Three Cities <br>
-  <span style="font-size:13px;"> *with [Michael Mullane](https://www.linkedin.com/in/michaelnmullane/) and [Timothy Haase](https://scholar.google.com/citations?user=iXUJmkgAAAAJ&hl=en)* </span>
+  <span style="font-size:13px;"> *with [Michael Mullane](https://www.linkedin.com/in/michaelnmullane/) and [Timothy Haase](https://scholar.google.com/citations?user=iXUJmkgAAAAJ&hl=en)* </span> <br>
   <span style="font-size:13px;"> Under Review </span>
 
 - Healthcare Strikes and Maternal Care in India <br>
